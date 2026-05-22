@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Integration Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="derivation calc icon.png">
+    <script>
+    window.MathJax = {
+      tex: { inlineMath: [['\\(','\\)'], ['$', '$']] },
+      svg: { fontCache: 'global' }
+    };
+    </script>
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Integration Calculator</h1>
+        <p>Enter an expression in terms of x</p>
+
+        <input id="expression" type="text" placeholder="Example: sin(x)*cos(x) or x^2*e^x">
+
+        <div class="bounds-row">
+            <div class="bounds-group">
+                <label for="lower">Lower bound <span class="optional">(optional)</span></label>
+                <input id="lower" type="text" placeholder="e.g. 0">
+            </div>
+            <div class="bounds-group">
+                <label for="upper">Upper bound <span class="optional">(optional)</span></label>
+                <input id="upper" type="text" placeholder="e.g. pi">
+            </div>
+        </div>
+
+        <button id="calcBtn">Calculate</button>
+
+        <div class="visual-box-wrap">
+            <h2 class="visual-title">This will be calculated:</h2>
+            <div class="visual-box">
+                <div id="visualization" class="visual-math">\(\int x \, dx\)</div>
+            </div>
+        </div>
+
+        <p id="error" class="error-message"></p>
+
+        <div id="results" class="results-section"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
