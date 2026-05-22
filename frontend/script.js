@@ -1,5 +1,5 @@
-const API_URL = "http://localhost:5002/integrate";
-const PREVIEW_URL = "http://localhost:5002/preview";
+const API_URL = "https://integration-calculator-hvjg.onrender.com/integrate";
+const PREVIEW_URL = "https://integration-calculator-hvjg.onrender.com/preview";
 
 const input = document.getElementById("expression");
 const lowerInput = document.getElementById("lower");
